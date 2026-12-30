@@ -3,7 +3,7 @@
 **Play it here: https://richardyan701.github.io/keep-left-japan-play/**
 
 A driving game on the real street maps of Tokyo, Osaka and Kyoto. It runs in the browser on phones, tablets and
-computers. There is nothing to install and no account.
+computers. There is nothing to install, no account and nothing to update: the page loads its newest version by itself.
 
 - No advertising, no promotion, nothing to buy.
 - No tracking. The page loads nothing but the files in this folder, and your progress is saved only in your own browser.
