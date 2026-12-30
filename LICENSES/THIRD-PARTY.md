@@ -18,7 +18,7 @@ the sights of Osaka, Kyoto and Kobe were made for this game. Everything else:
 | Recorded voices (computer voices, no real person) | `data/vox_*.mp3`, `data/vox.json`, `data/story.json` | terms of VOICEVOX Nemo, https://voicevox.hiroshiba.jp/nemo/term/ | **VOICEVOX Nemo** |
 | Drawing library | installed by npm, bundled into `game.js` | MIT | © 2010-2025 three.js authors (`three-MIT.txt`) |
 | Unpacking | installed by npm, bundled into `game.js` | MIT | © 2026 Arjun Barrett, fflate (`fflate-MIT.txt`) |
-| Lettering | loaded from Google Fonts | SIL Open Font Licence | Barlow Semi Condensed, Yuji Boku |
+| Lettering | `site/barlow-*.woff2`, `site/yuji-boku.woff2` on the public page, elsewhere loaded from Google Fonts | SIL Open Font Licence | Barlow Semi Condensed (`barlow-OFL.txt`), Yuji Boku (`yuji-boku-OFL.txt`); Noto Sans on number plates and a shop sign, as part of the pictures |
 
 Sources of fares, prices, fines and texts are listed on the About page (`tAbout()` in `src/main.js`)
 and in `docs/`.
