@@ -1,0 +1,14 @@
+# For a host that reads this file (Cloudflare Pages). GitHub Pages does not.
+# Nobody can show the game inside a page of theirs, and nothing is taken for something else than it is.
+/*
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Strict-Transport-Security: max-age=31536000
+# These are asked for with a number made from their content (?v=), so they can stay in the browser for a day without asking again.
+/data/*
+  Cache-Control: public, max-age=86400
+/game.js
+  Cache-Control: public, max-age=86400
+/*.woff2
+  Cache-Control: public, max-age=86400
